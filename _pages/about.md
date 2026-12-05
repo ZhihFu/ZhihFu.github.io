@@ -1204,8 +1204,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
 # 📃 Services
 Serving as reviewer for:
-- Conference: ICLR, ACL, AAAI, WWW, IJCNN, ACM MM Asia.
-- Journal: PR.
+- Conference: ICLR, ACL, AAAI, WWW.
+- Journal: TCSVT, PR.
 
 
 <br>
